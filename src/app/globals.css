@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F8F9FA;
+  --foreground: #2F4F4F;
+  
+  /* Vedicwise Brand Colors */
+  --sandalwood: #C2B280;
+  --saffron: #F4C430;
+  --sage: #8A9A5B;
+  --slate: #2F4F4F;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sandalwood: var(--sandalwood);
+  --color-saffron: var(--saffron);
+  --color-sage: var(--sage);
+  --color-slate: var(--slate);
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
